@@ -1,0 +1,12 @@
+{
+  "name": "terravera-scripts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "e2e": "npx tsx e2e-test.ts"
+  },
+  "dependencies": {
+    "@iota/iota-sdk": "*",
+    "tsx": "^4.0.0"
+  }
+}
